@@ -1,1 +1,2 @@
-# This is my first empty python file
+for i in range(1,20):
+    print(i)
